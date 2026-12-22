@@ -150,7 +150,7 @@
     "@types/d3-force": "^3.0.10",
     "@vercel/blob": "^2.8.2",
     "@xyflow/react": "^12.12.0",
-    "better-auth": "^1.7.13",
+    "better-auth": "^1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cron-parser": "^5.10.2",
